@@ -27,7 +27,7 @@ export const T = {
     mes: (m: number, esMes: string) => esMes,
     /** dd de mes de aaaa */
     fechaLarga: "26 de diciembre de 2026",
-    limite: "5 de diciembre 2026",
+    limite: "8 de diciembre 2026",
 
     gateTitulo: "Elige tu idioma",
     gateEs: "Español",
@@ -131,7 +131,7 @@ export const T = {
       "La ceremonia religiosa y la recepción son en Guadalupe Ixcotla: el traslado entre una y otra es corto.",
       "Te esperamos puntuales a las 4:00 de la tarde; nos hace mucha ilusión que nos acompañen desde la misa.",
       "Los pases de tu invitación son los que aparecen en tu confirmación y son intransferibles.",
-      "Confirma tu asistencia antes del 5 de diciembre de 2026 para poder apartar tu lugar.",
+      "Confirma tu asistencia antes del 8 de diciembre de 2026 para poder apartar tu lugar.",
     ],
 
     hospedaje: "Hospedaje",
@@ -247,7 +247,7 @@ export const T = {
   en: {
     mes: (m: number) => MESES_EN[m],
     fechaLarga: "December 26, 2026",
-    limite: "December 5, 2026",
+    limite: "December 8, 2026",
 
     gateTitulo: "Choose your language",
     gateEs: "Español",
@@ -351,7 +351,7 @@ export const T = {
       "The church ceremony and the reception are both in Guadalupe Ixcotla: the trip between them is short.",
       "We'll be waiting for you at 4:00 in the afternoon; it would mean a lot to have you with us from the ceremony.",
       "The seats on your invitation are the ones shown in your RSVP and cannot be transferred.",
-      "Please RSVP before December 5, 2026 so we can save your seat.",
+      "Please RSVP before December 8, 2026 so we can save your seat.",
     ],
 
     hospedaje: "Where to stay",
